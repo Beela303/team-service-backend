@@ -2,6 +2,10 @@
 A Python service for collecting structured feedback, storing it in PostgreSQL, 
 exposing a REST API, and generating operational analytics reports.
 
+Live: 
+https://team-service-backend.onrender.com/docs
+https://team-service-backend.onrender.com/redoc
+
 ## TECHNOLOGIES
 | TECHNOLOGY | PURPOSE |
 |---|---|
